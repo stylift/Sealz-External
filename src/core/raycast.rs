@@ -1,4 +1,4 @@
-// RAYCAST FOR WALLCHECK (PURE VIBECODE BY CHATGPT). im lazy
+// RAYCAST FOR WALLCHECK (CHATGPT made this). im lazy
 
 use glam::Vec3;
 use crate::core::roblox::CFrame;
