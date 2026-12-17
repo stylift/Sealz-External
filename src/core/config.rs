@@ -7,7 +7,6 @@ use obfstr::{obfstr , obfstring};
 
 #[derive(Default, Clone , Debug)]
 pub struct SoftwareConfig {
-    // unsafe settings
     pub interface_enable: bool,
     pub tab_selection: i32,
     pub configlist: Vec<String>,
