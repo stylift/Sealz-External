@@ -1,3 +1,5 @@
+// Phantom forces, blox strike and more support.
+
 use proc_mem::Process;
 use crate::core::offset;
 use crate::core::memory;
