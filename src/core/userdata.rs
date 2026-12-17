@@ -1,4 +1,4 @@
-// CFRAME , VECTOR3, VECTOR2, COLOR3 LIB (PURE VIBECODE BY CHATGPT). im lazy
+// CFRAME , VECTOR3, VECTOR2, COLOR3 LIB (chatgpt). im lazy
 
 use glam::{EulerRot, Mat3, Quat, Vec2 as GVec2, Vec3 as GVec3};
 use mlua::{AnyUserData, Error, Lua, MetaMethod, Result, UserData, UserDataFields, UserDataMethods, Value, Variadic};
