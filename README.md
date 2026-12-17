@@ -1,2 +1,9 @@
-# Sealz-External
-(discontinued) roblox external ESP + Wallcheck written in rust.
+# Sealz-External (Discontinued)
+a roblox external developed by myself (`userdata.rs`, `raycast.rs`, `input.rs` and `roblox.rs` are written by chatgpt).
+you need to update offset by yourself (use this offset dumper: https://git.imtheo.lol/theo/RbxDumperV2)
+
+# Build
+```
+cargo build --release
+```
+output: `target/release/ExternalRewrite.exe`
